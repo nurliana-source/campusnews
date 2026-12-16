@@ -1,16 +1,26 @@
-# campus_news_fixed
+# Campus News
 
-A new Flutter project.
+Aplikasi mobile berita kampus yang dibuat dengan Flutter.
 
-## Getting Started
+## Fitur
+- Daftar dan detail berita
+- Tambah berita
+- Informasi unit kampus
+- Peta
+- Notifikasi
+- Penyimpanan data lokal (SQLite)
 
-This project is a starting point for a Flutter application.
+## Teknologi
+- Flutter & Dart
+- sqflite
 
-A few resources to get you started if this is your first Flutter project:
+## Cara Menjalankan
+```bash
+git clone https://github.com/nurliana-source/campusnews.git
+cd campusnews
+flutter pub get
+flutter run
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Pembuat
+Nurliana Pasaribu, Informatika, Universitas 17 Agustus 1945 Jakarta
